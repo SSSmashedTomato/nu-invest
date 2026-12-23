@@ -65441,7 +65441,7 @@ return a+(s==null?0:s)},
 $S:157}
 A.Dv.prototype={
 M(a){var s=A.acd(B.a5,A.aer(B.a5,null,null,B.h2,B.l),B.l,!0),r=s.yZ(s.ok.a2b(B.i,B.i))
-return new A.u1(A.aA(["/",new A.Xj(),"/caixinhas",new A.Xk()],t.N,t.Ab),"/caixinhas",new A.Xl(),"Nu Invest",r,!1,null)}}
+return new A.u1(A.aA(["/",new A.Xj(),"/caixinhas",new A.Xk()],t.N,t.Ab),"/",new A.Xl(),"Nu Invest",r,!1,null)}}
 A.Xj.prototype={
 $1(a){return B.AQ},
 $S:418}
