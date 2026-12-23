@@ -17,8 +17,7 @@ class NuInvestApp extends StatelessWidget {
       title: 'Nu Invest',
       debugShowCheckedModeBanner: false,
       theme: buildNuTheme(),
-      // '/caixinhas' empilha '/' por baixo, então o X volta para a Home.
-      initialRoute: CaixinhasScreen.route,
+      initialRoute: HomeScreen.route,
       routes: {
         HomeScreen.route: (_) => const HomeScreen(),
         CaixinhasScreen.route: (_) => const CaixinhasScreen(),
